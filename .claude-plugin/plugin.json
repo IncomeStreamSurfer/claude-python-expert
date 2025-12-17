@@ -1,0 +1,22 @@
+{
+  "name": "claude-python-expert",
+  "version": "1.0.0",
+  "description": "Python development assistant with type hints and best practices for Claude Code",
+  "author": {
+    "name": "IncomeStreamSurfer",
+    "url": "https://github.com/IncomeStreamSurfer"
+  },
+  "homepage": "https://github.com/IncomeStreamSurfer/claude-python-expert",
+  "repository": "https://github.com/IncomeStreamSurfer/claude-python-expert",
+  "license": "MIT",
+  "keywords": [
+    "python",
+    "type-hints",
+    "mypy",
+    "pydantic",
+    "best-practices",
+    "linting",
+    "testing",
+    "async"
+  ]
+}
